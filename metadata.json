@@ -1,0 +1,5 @@
+{
+  "name": "SchoolHub Management System",
+  "description": "A comprehensive school management web application with a secure Firebase-powered authentication system for managing exams, students, schedules, and more.",
+  "requestFramePermissions": []
+}
